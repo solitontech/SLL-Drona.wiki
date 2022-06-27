@@ -121,3 +121,71 @@ The target VI should be stopped and all the references should be closed at the e
 
 - In this example, the VI is stopped by setting true to the stop boolean in the VI.<br>
 
+
+# Assert Timer
+
+**Target Front Panel**
+
+![image](https://user-images.githubusercontent.com/103982909/175961023-81a938e4-8c51-4f03-9d47-c74b19f7618d.png)
+
+**Testcase**
+
+![image](https://user-images.githubusercontent.com/103982909/175961436-3ab99636-9aa0-4892-991a-7c7031ff2ea0.png)
+
+**Testcase steps:**
+
+**Step 1 => Define test**
+
+![image](https://user-images.githubusercontent.com/103982909/175961565-9d1783e7-19ec-40da-bc44-ebf789b34043.png)
+
+Initially define the test that we are going to perform, so that all the
+other test in the block diagram will become part of the defined test. <br>
+
+- In this example, test is defined as "Timer test". <br>
+
+**Step 2 => SETUP**
+
+![image](https://user-images.githubusercontent.com/103982909/175961684-45c332a8-e93e-4eaa-ba5a-b8c694cd9a32.png)
+
+Setup is a stage where we define in which VI we are going to run the test and the VI should be kept in the memory. <br>
+
+- In this example, Static reference of the VI is given.<br>
+
+**Step 3 => FP Methods**
+
+![image](https://user-images.githubusercontent.com/103982909/175961894-0f595991-c9ef-4065-85a4-9c1c837db2bc.png)
+
+To test certain VI, it should be in a running state or the front panel should be open(sometimes front most), hence in this step, the VI is set in desired state.<br>
+
+- In this example, the VI should be in a running state and the front panel should be the front most. <br>
+
+**Step 4 => Set Values**
+
+![image](https://user-images.githubusercontent.com/103982909/175962323-c117f5c0-ee48-42e1-b0f7-2391f15b793c.png)
+
+Values to the controls are set in this step.<br>
+
+- In this example, Keyboard simulation is used to set values to the boolean(Start). This is done because the boolean has a latch mechanical action. <br>
+
+**Step 5 => Assert Values**
+
+![image](https://user-images.githubusercontent.com/103982909/175962464-433d2b39-2203-4a66-8089-7e8085473987.png)
+
+Values are asserted, to check if the desired values are obtained or not. <br>
+
+- In this example, the numeric indicator is asserted to check if the desired time values are obtained, else it fails the testcase.<br>
+
+In asserting time value, we can verify if the timer time and the actual time are equal, by measuring time period from start to end.<br>
+Example:
+![image](https://user-images.githubusercontent.com/103982909/175963342-80aefc21-d556-4d06-9932-eb9d4b4b5f90.png)
+
+
+**Step 6 => Stop/End the VI**
+
+![image](https://user-images.githubusercontent.com/103982909/175962687-33ecb781-10c9-41ca-8d9f-9f6d7610b251.png)
+
+The target VI should be stopped and all the references should be closed at the end of the test.<br>
+
+- In this example, the VI is stopped by setting true to the stop boolean in the VI.<br>
+
+

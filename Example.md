@@ -4,7 +4,7 @@
 
 **Target Front Panel**
 
-![image](https://user-images.githubusercontent.com/103982909/175918890-b5cc5a8e-e2bf-4573-9454-a6d10d72687c.png)
+![image](https://user-images.githubusercontent.com/103982909/175969812-28a9e859-a6ef-475a-aff0-79cede2b892c.png)
 
 **Testcase**
 
@@ -68,11 +68,11 @@ The target VI should be stopped and all the references should be closed at the e
 
 **Target Front Panel**
 
-![image](https://user-images.githubusercontent.com/103982909/175933876-0593a97b-f00b-45a6-b3c3-a26072672ef8.png)
+![image](https://user-images.githubusercontent.com/103982909/175970335-d46913f9-a057-472a-80c3-56e8926cb33d.png)
 
 **Testcase**
 
-![image](https://user-images.githubusercontent.com/103982909/175934044-a14152d8-2908-4804-9d90-ee6a212bece9.png)
+![image](https://user-images.githubusercontent.com/103982909/175970603-3fd15b5a-435e-41e2-a93a-03ffa91f72ec.png)
 
 **Testcase steps:**
 
